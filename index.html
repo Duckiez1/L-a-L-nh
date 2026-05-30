@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sợi gai giữ lưng thẳng – Sợi lụa giữ lòng mềm | Lụa Lành</title>
+<!-- Google Fonts – bổ sung subset tiếng Việt -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Sans:wght@300;400;500&display=swap&subset=vietnamese,latin" rel="stylesheet">
+<style>
+  :root {
+    --ecru: #E8DFC8;
+    --ecru-light: #F2ECD9;
+    --ecru-dark: #D4C9A8;
+    --indigo: #2A3B5C;
+    --indigo-deep: #1A2640;
+    --indigo-mid: #3D5480;
+    --indigo-mist: #C8D0E0;
+    --brown: #6B4A2A;
+    --brown-light: #9B7150;
+    --brown-pale: #E8D8C0;
+    --stone: #8A8070;
+    --fog: #B8B0A0;
+    --white-warm: #FAF6EE;
+    --text-dark: #1E1A14;
+    --text-mid: #4A3F30;
+    --text-light: #7A6E5C;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    /* Font stack ưu tiên font hỗ trợ tiếng Việt chuẩn */
+    font-family: 'Noto Serif', 'Cormorant Garamond', 'Times New Roman', Georgia, serif;
+    background: var(--white-warm);
+    color: var(--text-dark);
+    font-size: 17px;
+    line-height: 1.85;
+    font-weight: 400;
+  }
+
+  /* Riêng heading dùng Cormorant Garamond – vẫn giữ style */
+  h1, h2, h3, h4, .hero-title, .section-title, .artisan-quote, .voice-quote, .blog-card-title, .modal-title, .footer-brand {
+    font-family: 'Cormorant Garamond', 'Noto Serif', Georgia, serif;
+    font-weight: 400;
+  }
+
+  /* Sans-serif cho chữ nhỏ */
+  .nav-links a, .hero-eyebrow, .section-label, .colour-label, .property-name, .blog-tag, .blog-read, .hero-cta, .modal-blog-num, .footer-col h5, .footer-bottom {
+    font-family: 'Noto Sans', 'Segoe UI', sans-serif;
+    font-weight: 300;
+  }
+
+  /* ─── GRAIN OVERLAY (giữ nguyên) ─── */
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.4;
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 1.4rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(250,246,238,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--ecru-dark);
+  }
+  .nav-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    letter-spacing: 0.15em;
+    color: var(--indigo-deep);
+    text-transform: uppercase;
+  }
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+  }
+  .nav-links a {
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--text-light);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  .nav-links a:hover { color: var(--indigo); }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-left {
+    background: var(--indigo-deep);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 7rem 4rem 5rem;
+    position: relative;
+  }
+  .hero-left::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(45deg, transparent, transparent 2px, rgba(255,255,255,0.02) 2px, rgba(255,255,255,0.02) 4px);
+  }
+  .hero-left::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: 
+      repeating-linear-gradient(0deg, transparent, transparent 8px, rgba(255,255,255,0.015) 8px, rgba(255,255,255,0.015) 9px),
+      repeating-linear-gradient(90deg, transparent, transparent 8px, rgba(255,255,255,0.015) 8px, rgba(255,255,255,0.015) 9px);
+    pointer-events: none;
+  }
+  .hero-eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--indigo-mist);
+    margin-bottom: 2rem;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-title {
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    line-height: 1.15;
+    color: var(--ecru-light);
+    position: relative;
+    z-index: 1;
+    margin-bottom: 2rem;
+  }
+  .hero-title em {
+    font-style: italic;
+    color: var(--ecru-dark);
+  }
+  .hero-tagline {
+    font-size: 0.9rem;
+    color: var(--indigo-mist);
+    max-width: 340px;
+    line-height: 1.8;
+    position: relative;
+    z-index: 1;
+    border-left: 2px solid var(--indigo-mid);
+    padding-left: 1.2rem;
+  }
+  .hero-right {
+    background: var(--ecru);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 7rem 4rem 5rem;
+    position: relative;
+  }
+  .hero-right::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C8B890' stroke-width='0.5' opacity='0.4'%3E%3Cline x1='0' y1='10' x2='60' y2='10'/%3E%3Cline x1='0' y1='20' x2='60' y2='20'/%3E%3Cline x1='0' y1='30' x2='60' y2='30'/%3E%3Cline x1='0' y1='40' x2='60' y2='40'/%3E%3Cline x1='0' y1='50' x2='60' y2='50'/%3E%3Cline x1='10' y1='0' x2='10' y2='60'/%3E%3Cline x1='20' y1='0' x2='20' y2='60'/%3E%3Cline x1='30' y1='0' x2='30' y2='60'/%3E%3Cline x1='40' y1='0' x2='40' y2='60'/%3E%3Cline x1='50' y1='0' x2='50' y2='60'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  .hero-story {
+    position: relative;
+    z-index: 1;
+  }
+  .hero-story-pull {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-style: italic;
+    color: var(--brown);
+    margin-bottom: 1.8rem;
+    line-height: 1.5;
+  }
+  .hero-story p {
+    color: var(--text-mid);
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    max-width: 440px;
+  }
+  .hero-cta {
+    display: inline-block;
+    margin-top: 2.5rem;
+    padding: 0.85rem 2.4rem;
+    background: var(--indigo-deep);
+    color: var(--ecru-light);
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+  .hero-cta:hover {
+    background: var(--indigo);
+    letter-spacing: 0.25em;
+  }
+
+  /* Scroll indicator */
+  .scroll-line {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    z-index: 10;
+  }
+  .scroll-line span {
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--fog);
+  }
+  .scroll-line::after {
+    content: '';
+    width: 1px;
+    height: 50px;
+    background: linear-gradient(to bottom, var(--fog), transparent);
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 0.3; transform: scaleY(1); }
+    50% { opacity: 1; transform: scaleY(1.1); }
+  }
+
+  /* Colour bar */
+  .colour-bar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .colour-swatch {
+    padding: 4rem 3rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .colour-swatch.ecru { background: var(--ecru-light); }
+  .colour-swatch.indigo { background: var(--indigo-deep); }
+  .colour-swatch.brown { background: var(--brown); }
+  .colour-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-bottom: 0.6rem;
+  }
+  .colour-swatch.ecru .colour-label { color: var(--text-light); }
+  .colour-swatch.indigo .colour-label { color: var(--indigo-mist); }
+  .colour-swatch.brown .colour-label { color: rgba(255,255,255,0.6); }
+  .colour-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+  }
+  .colour-swatch.ecru .colour-name { color: var(--brown); }
+  .colour-swatch.indigo .colour-name { color: var(--ecru-light); }
+  .colour-swatch.brown .colour-name { color: var(--ecru-light); }
+  .colour-desc {
+    font-size: 0.85rem;
+    line-height: 1.7;
+  }
+  .colour-swatch.ecru .colour-desc { color: var(--text-mid); }
+  .colour-swatch.indigo .colour-desc { color: var(--indigo-mist); }
+  .colour-swatch.brown .colour-desc { color: rgba(255,255,255,0.75); }
+  .colour-origin {
+    margin-top: 1.2rem;
+    font-size: 0.78rem;
+    font-style: italic;
+  }
+  .colour-swatch.ecru .colour-origin { color: var(--stone); }
+  .colour-swatch.indigo .colour-origin { color: var(--indigo-mist); }
+  .colour-swatch.brown .colour-origin { color: rgba(255,255,255,0.5); }
+
+  /* Sections */
+  section { padding: 7rem 0; }
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 3rem;
+  }
+  .section-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-bottom: 1rem;
+  }
+  .section-title {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 300;
+    line-height: 1.2;
+    color: var(--text-dark);
+    margin-bottom: 2.5rem;
+  }
+  .section-title em { font-style: italic; color: var(--brown); }
+  .divider {
+    width: 60px;
+    height: 1px;
+    background: var(--ecru-dark);
+    margin: 2rem 0;
+  }
+
+  /* Mechanism */
+  .mechanism {
+    background: var(--indigo-deep);
+    padding: 7rem 0;
+  }
+  .mechanism .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+  .mechanism .section-label { color: var(--indigo-mist); }
+  .mechanism .section-title { color: var(--ecru-light); }
+  .mechanism .section-title em { color: var(--ecru-dark); }
+  .mechanism .divider { background: var(--indigo-mid); }
+  .mechanism-text p {
+    color: var(--indigo-mist);
+    margin-bottom: 1.2rem;
+    font-size: 0.95rem;
+  }
+  .ratio-visual {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .ratio-bar-wrap { position: relative; }
+  .ratio-label {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.6rem;
+    color: var(--indigo-mist);
+  }
+  .ratio-bar {
+    height: 48px;
+    display: flex;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.1);
+  }
+  .ratio-silk {
+    background: linear-gradient(135deg, var(--ecru-light), var(--ecru));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: var(--brown);
+  }
+  .ratio-hemp {
+    background: linear-gradient(135deg, var(--brown), var(--brown-light));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: var(--ecru-light);
+  }
+  .property-list {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  .property-item {
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 1.2rem;
+  }
+  .property-name {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--indigo-mist);
+    margin-bottom: 0.4rem;
+  }
+  .property-val {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: var(--ecru-light);
+  }
+
+  /* Artisan */
+  .artisan {
+    background: var(--ecru-light);
+    padding: 7rem 0;
+  }
+  .artisan .container {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 5rem;
+    align-items: start;
+  }
+  .artisan-frame {
+    background: var(--ecru-dark);
+    aspect-ratio: 3/4;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .artisan-frame svg { width: 100%; height: 100%; }
+  .artisan-badge {
+    position: absolute;
+    bottom: 1.5rem;
+    left: 1.5rem;
+    right: 1.5rem;
+    background: rgba(26,38,64,0.9);
+    padding: 1rem 1.2rem;
+    backdrop-filter: blur(4px);
+  }
+  .artisan-badge-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: var(--ecru-light);
+    display: block;
+  }
+  .artisan-badge-detail {
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 0.62rem;
+    letter-spacing: 0.15em;
+    color: var(--indigo-mist);
+    display: block;
+    margin-top: 0.3rem;
+  }
+  .artisan-content { padding-top: 1rem; }
+  .artisan-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.7rem;
+    font-style: italic;
+    line-height: 1.4;
+    color: var(--indigo-deep);
+    margin: 1.5rem 0;
+    padding-left: 1.5rem;
+    border-left: 3px solid var(--brown);
+  }
+  .artisan-content p {
+    color: var(--text-mid);
+    font-size: 0.95rem;
+    margin-bottom: 1.1rem;
+  }
+
+  /* Blogs */
+  .blogs {
+    background: var(--white-warm);
+    padding: 7rem 0;
+  }
+  .blogs-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 4rem;
+  }
+  .blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5px;
+    background: var(--ecru-dark);
+  }
+  .blog-card {
+    background: var(--white-warm);
+    cursor: pointer;
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .blog-card:hover { background: var(--ecru-light); }
+  .blog-card-inner {
+    padding: 2.5rem;
+    height: 100%;
+  }
+  .blog-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem;
+    line-height: 1;
+    color: var(--ecru-dark);
+    display: block;
+    margin-bottom: 1.2rem;
+    transition: color 0.35s;
+  }
+  .blog-card:hover .blog-num { color: var(--brown-pale); }
+  .blog-tag {
+    font-size: 0.6rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-bottom: 0.8rem;
+    display: block;
+  }
+  .blog-card-title {
+    font-size: 1.3rem;
+    line-height: 1.35;
+    color: var(--indigo-deep);
+    margin-bottom: 1rem;
+  }
+  .blog-excerpt {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    line-height: 1.75;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .blog-read {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--brown);
+    opacity: 0;
+    transition: opacity 0.35s;
+  }
+  .blog-card:hover .blog-read { opacity: 1; }
+  .blog-read::after { content: '→'; }
+
+  /* Modal */
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(26,38,64,0.6);
+    z-index: 200;
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 2rem;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s;
+    overflow-y: auto;
+  }
+  .modal-overlay.open {
+    opacity: 1;
+    pointer-events: all;
+  }
+  .modal {
+    background: var(--white-warm);
+    max-width: 760px;
+    width: 100%;
+    margin: auto;
+    position: relative;
+    transform: translateY(30px);
+    transition: transform 0.4s ease;
+  }
+  .modal-overlay.open .modal {
+    transform: translateY(0);
+  }
+  .modal-header {
+    background: var(--indigo-deep);
+    padding: 3.5rem 4rem 2.5rem;
+    position: relative;
+  }
+  .modal-close {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    background: none;
+    border: none;
+    color: var(--indigo-mist);
+    font-size: 1.5rem;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s;
+    line-height: 1;
+  }
+  .modal-close:hover { color: var(--ecru-light); }
+  .modal-blog-num {
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 0.9rem;
+    color: var(--indigo-mist);
+    letter-spacing: 0.2em;
+    display: block;
+    margin-bottom: 0.8rem;
+  }
+  .modal-title {
+    font-size: 2rem;
+    font-weight: 300;
+    line-height: 1.25;
+    color: var(--ecru-light);
+  }
+  .modal-body {
+    padding: 3rem 4rem 4rem;
+  }
+  .modal-body p {
+    color: var(--text-mid);
+    margin-bottom: 1.2rem;
+    font-size: 0.95rem;
+    line-height: 1.9;
+  }
+  .modal-body h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--indigo-deep);
+    margin: 2.5rem 0 1rem;
+    font-style: italic;
+  }
+  .modal-body strong {
+    color: var(--text-dark);
+    font-weight: 400;
+  }
+
+  /* Visual direction */
+  .visual {
+    background: var(--indigo-deep);
+    padding: 7rem 0;
+    overflow: hidden;
+    position: relative;
+  }
+  .visual::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 600px;
+    height: 600px;
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 50%;
+  }
+  .visual::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -5%;
+    width: 400px;
+    height: 400px;
+    border: 1px solid rgba(255,255,255,0.04);
+    border-radius: 50%;
+  }
+  .visual .container { position: relative; z-index: 1; }
+  .visual .section-label { color: var(--indigo-mist); }
+  .visual .section-title { color: var(--ecru-light); }
+  .visual .section-title em { color: var(--ecru-dark); }
+  .visual .divider { background: var(--indigo-mid); }
+  .visual-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: rgba(255,255,255,0.08);
+    margin-top: 3rem;
+  }
+  .visual-item {
+    background: var(--indigo-deep);
+    padding: 2rem 2rem 2.5rem;
+    position: relative;
+  }
+  .visual-item-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    color: rgba(255,255,255,0.06);
+    position: absolute;
+    top: 1rem;
+    right: 1.2rem;
+    line-height: 1;
+  }
+  .visual-icon {
+    width: 36px;
+    height: 2px;
+    background: var(--brown-light);
+    margin-bottom: 1.2rem;
+  }
+  .visual-item h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    color: var(--ecru-light);
+    margin-bottom: 0.8rem;
+    font-weight: 400;
+  }
+  .visual-item p {
+    font-size: 0.82rem;
+    color: var(--indigo-mist);
+    line-height: 1.75;
+  }
+
+  /* Voice */
+  .voice {
+    background: var(--ecru);
+    padding: 6rem 0;
+    text-align: center;
+  }
+  .voice-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-style: italic;
+    font-weight: 300;
+    color: var(--indigo-deep);
+    line-height: 1.4;
+    max-width: 800px;
+    margin: 0 auto 1.5rem;
+  }
+  .voice-attr {
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  /* Footer */
+  footer {
+    background: var(--text-dark);
+    padding: 4rem 0;
+  }
+  footer .container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+  .footer-brand {
+    font-size: 1.4rem;
+    color: var(--ecru-light);
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+  }
+  .footer-tagline {
+    font-size: 0.82rem;
+    color: var(--fog);
+    line-height: 1.8;
+    font-style: italic;
+  }
+  .footer-col h5 {
+    font-size: 0.62rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-bottom: 1.2rem;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li {
+    margin-bottom: 0.6rem;
+    font-size: 0.85rem;
+    color: var(--fog);
+  }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.06);
+    margin-top: 3rem;
+    padding-top: 2rem;
+    text-align: center;
+    font-size: 0.62rem;
+    letter-spacing: 0.15em;
+    color: var(--stone);
+  }
+
+  /* Animations */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-left { min-height: 60vh; }
+    .mechanism .container,
+    .artisan .container { grid-template-columns: 1fr; }
+    .blog-grid { grid-template-columns: 1fr; }
+    .visual-grid { grid-template-columns: 1fr 1fr; }
+    footer .container { grid-template-columns: 1fr; }
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { gap: 1.2rem; }
+    .modal-header, .modal-body { padding: 2rem 2rem; }
+    .colour-bar { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">Lụa Lành</div>
+  <ul class="nav-links">
+    <li><a href="#bst">Bộ sưu tập</a></li>
+    <li><a href="#chat-lieu">Chất liệu</a></li>
+    <li><a href="#nghe-nhan">Nghệ nhân</a></li>
+    <li><a href="#blog">Câu chuyện</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="bst">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Bộ sưu tập 2026 · Lụa Lành</div>
+    <h1 class="hero-title">
+      Sợi gai<br>
+      giữ lưng thẳng<br>
+      <em>– Sợi lụa<br>giữ lòng mềm</em>
+    </h1>
+    <p class="hero-tagline">
+      BST "Sớm Mai" — 70% lụa tơ tằm Bảo Lộc đan cài 30% sợi gai dầu hữu cơ Quản Bạ. Không một gam hóa chất. Mỗi sản phẩm gắn tên nghệ nhân cụ thể.
+    </p>
+  </div>
+  <div class="hero-right">
+    <div class="hero-story">
+      <p class="hero-story-pull">Có một buổi sáng ở Hà Giang, Linh không thể rời mắt khỏi đôi tay của cụ Mai.</p>
+      <p>Cụ ngồi trước hiên, mắt nheo lại theo ánh sáng len qua sương. Bảy mươi hai tuổi, ngón tay chai sần như rễ cây, nhưng chuyển động của cụ thì tĩnh lặng đến kỳ lạ — nối từng sợi gai đứt bằng một cái búng nhẹ, đều đặn như nhịp thở.</p>
+      <p>Không vội. Không bỏ sót.</p>
+      <p>Linh hỏi cụ học từ đâu. Cụ bảo: <em>"Từ mẹ. Mẹ học từ bà. Cứ vậy thôi."</em></p>
+      <p>Và Lụa Lành bắt đầu từ cái tối đó.</p>
+      <a href="#blog" class="hero-cta">Đọc câu chuyện đầy đủ</a>
+    </div>
+  </div>
+  <div class="scroll-line"><span>Cuộn xuống</span></div>
+</section>
+
+<div class="colour-bar">
+  <div class="colour-swatch ecru fade-up">
+    <div class="colour-label">Màu 01 · Ecru</div>
+    <div class="colour-name">Trắng ngà</div>
+    <p class="colour-desc">Tinh khiết, ấm, nhẹ — có chiều sâu không phẳng lặng như trắng công nghiệp.</p>
+    <p class="colour-origin">Từ tro bếp và sáp ong · Đồng Văn, Hà Giang</p>
+  </div>
+  <div class="colour-swatch indigo fade-up">
+    <div class="colour-label">Màu 02 · Indigo</div>
+    <div class="colour-name">Xanh chàm</div>
+    <p class="colour-desc">Trầm tĩnh, bí ẩn — càng mặc càng đậm. Không phải màu xanh. Là chàm.</p>
+    <p class="colour-origin">Nhuộm lá chàm rừng 10+ lần · Bản Lùng Tám, Quản Bạ</p>
+  </div>
+  <div class="colour-swatch brown fade-up">
+    <div class="colour-label">Màu 03 · Brun</div>
+    <div class="colour-name">Nâu trầm</div>
+    <p class="colour-desc">Đất, ấm áp, hoài niệm — nâng đỡ người mặc như nền đất nâng cây.</p>
+    <p class="colour-origin">Từ củ nâu và vỏ cây rừng · Không pha màu hóa học</p>
+  </div>
+</div>
+
+<section class="mechanism" id="chat-lieu">
+  <div class="container">
+    <div class="mechanism-text fade-up">
+      <div class="section-label">Chất liệu · Kỹ thuật</div>
+      <h2 class="section-title">Lai ghép<br><em>chưa ai thử</em></h2>
+      <div class="divider"></div>
+      <p>Lụa Lành chọn một con đường chưa ai thử trên thị trường Việt: hai loại sợi tưởng chừng đối lập — một mịn như da, một thô như đất — khi chạm nhau đúng cách tạo ra thứ không thể tìm thấy ở bất kỳ đâu.</p>
+      <p>Vải vừa rủ mềm ở vai, vừa giữ form ở thân, vừa tạo ra những hạt nút sần nhỏ trên bề mặt như dấu tay của người dệt để lại.</p>
+      <p>Tỉ lệ 70/30 được thử nghiệm qua 11 mẫu vải trong ba tháng. Không phải con số ngẫu nhiên.</p>
+      <div class="property-list">
+        <div class="property-item"><div class="property-name">Nguồn lụa</div><div class="property-val">Bảo Lộc, Lâm Đồng</div></div>
+        <div class="property-item"><div class="property-name">Nguồn gai</div><div class="property-val">Quản Bạ, Hà Giang</div></div>
+        <div class="property-item"><div class="property-name">Nhuộm</div><div class="property-val">100% tự nhiên</div></div>
+        <div class="property-item"><div class="property-name">Dệt</div><div class="property-val">Thủ công, tay</div></div>
+      </div>
+    </div>
+    <div class="ratio-visual fade-up">
+      <div class="ratio-bar-wrap">
+        <div class="ratio-label"><span>Lụa tơ tằm Bảo Lộc</span><span>70%</span></div>
+        <div class="ratio-bar"><div class="ratio-silk" style="width:70%">mềm · bóng · rủ</div><div class="ratio-hemp" style="width:30%">đứng · thô · bền</div></div>
+        <div class="ratio-label" style="margin-top:0.4rem"><span></span><span>30% · Gai dầu Quản Bạ</span></div>
+      </div>
+      <svg viewBox="0 0 360 260" xmlns="http://www.w3.org/2000/svg" style="border:1px solid rgba(255,255,255,0.08)">
+        <rect width="360" height="260" fill="#1A2640"/>
+        <defs><pattern id="woven" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+          <rect width="24" height="24" fill="#1E2E4A"/>
+          <rect x="0" y="2" width="24" height="4" fill="#E2D9C0" opacity="0.6"/>
+          <rect x="0" y="10" width="24" height="4" fill="#D4C9A8" opacity="0.5"/>
+          <rect x="0" y="18" width="24" height="4" fill="#E2D9C0" opacity="0.6"/>
+          <rect x="2" y="0" width="3" height="24" fill="#7A5530" opacity="0.5"/>
+          <rect x="10" y="0" width="3" height="24" fill="#6B4A2A" opacity="0.4"/>
+          <rect x="18" y="0" width="3" height="24" fill="#7A5530" opacity="0.5"/>
+          <rect x="2" y="2" width="3" height="4" fill="#C8B890" opacity="0.9"/>
+          <rect x="10" y="10" width="3" height="4" fill="#C8B890" opacity="0.9"/>
+          <rect x="18" y="18" width="3" height="4" fill="#C8B890" opacity="0.9"/>
+        </pattern></defs>
+        <rect width="360" height="260" fill="url(#woven)"/>
+        <text x="20" y="230" fill="#E8DFC8" opacity="0.4" font-size="10" font-family="serif" font-style="italic">70% lụa tơ tằm Bảo Lộc · 30% sợi gai Quản Bạ</text>
+        <circle cx="80" cy="60" r="2.5" fill="#C8B890" opacity="0.7"/>
+        <circle cx="160" cy="130" r="3" fill="#C8B890" opacity="0.6"/>
+        <circle cx="240" cy="80" r="2" fill="#C8B890" opacity="0.8"/>
+        <circle cx="300" cy="180" r="2.5" fill="#C8B890" opacity="0.5"/>
+        <circle cx="120" cy="190" r="2" fill="#C8B890" opacity="0.7"/>
+      </svg>
+      <p style="font-size:0.75rem;color:var(--indigo-mist);text-align:center;font-style:italic">Hạt nút sần trên bề mặt vải — dấu của tay người dệt</p>
+    </div>
+  </div>
+</section>
+
+<section class="artisan" id="nghe-nhan">
+  <div class="container">
+    <div class="artisan-frame fade-up">
+      <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="400" fill="#D4C9A8"/>
+        <defs><pattern id="stone-wall" x="0" y="0" width="40" height="30" patternUnits="userSpaceOnUse">
+          <rect width="40" height="30" fill="#C8BA98"/><rect x="1" y="1" width="38" height="13" fill="#D4C4A0" rx="0.5"/>
+          <rect x="21" y="16" width="18" height="13" fill="#D0C09A" rx="0.5"/><rect x="1" y="16" width="18" height="13" fill="#CCC09A" rx="0.5"/>
+        </pattern></defs>
+        <rect width="300" height="280" fill="url(#stone-wall)" opacity="0.5"/>
+        <rect width="300" height="80" fill="#E8DFC8" opacity="0.7"/>
+        <polygon points="0,120 60,50 120,90 180,40 240,70 300,80 300,160 0,160" fill="#3D5480" opacity="0.3"/>
+        <polygon points="0,140 80,80 150,110 220,60 300,100 300,180 0,180" fill="#2A3B5C" opacity="0.4"/>
+        <ellipse cx="150" cy="290" rx="65" ry="80" fill="#2A3B5C"/>
+        <rect x="95" y="300" width="110" height="100" fill="#1A2640" rx="5"/>
+        <line x1="100" y1="310" x2="200" y2="310" stroke="#C8B890" stroke-width="1" opacity="0.4"/>
+        <line x1="100" y1="320" x2="200" y2="320" stroke="#C8B890" stroke-width="1" opacity="0.4"/>
+        <line x1="100" y1="330" x2="200" y2="330" stroke="#C8B890" stroke-width="1" opacity="0.3"/>
+        <ellipse cx="150" cy="195" rx="30" ry="34" fill="#C4A880"/>
+        <ellipse cx="150" cy="175" rx="32" ry="20" fill="#2A3B5C"/>
+        <ellipse cx="115" cy="310" rx="18" ry="10" fill="#B89060" transform="rotate(-15,115,310)"/>
+        <ellipse cx="185" cy="315" rx="16" ry="9" fill="#B89060" transform="rotate(10,185,315)"/>
+        <path d="M 115 305 Q 150 295 185 310" stroke="#E8DFC8" stroke-width="2" fill="none" opacity="0.8"/>
+        <line x1="80" y1="340" x2="80" y2="400" stroke="#8A6030" stroke-width="4"/>
+        <line x1="220" y1="340" x2="220" y2="400" stroke="#8A6030" stroke-width="4"/>
+        <line x1="75" y1="345" x2="225" y2="345" stroke="#8A6030" stroke-width="3"/>
+        <line x1="100" y1="345" x2="100" y2="390" stroke="#E8DFC8" stroke-width="0.8" opacity="0.6"/>
+        <line x1="115" y1="345" x2="115" y2="390" stroke="#D4C9A8" stroke-width="0.8" opacity="0.5"/>
+        <line x1="130" y1="345" x2="130" y2="390" stroke="#E8DFC8" stroke-width="0.8" opacity="0.6"/>
+        <line x1="145" y1="345" x2="145" y2="390" stroke="#C8B890" stroke-width="1" opacity="0.7"/>
+        <line x1="160" y1="345" x2="160" y2="390" stroke="#E8DFC8" stroke-width="0.8" opacity="0.5"/>
+        <line x1="175" y1="345" x2="175" y2="390" stroke="#D4C9A8" stroke-width="0.8" opacity="0.6"/>
+        <line x1="190" y1="345" x2="190" y2="390" stroke="#E8DFC8" stroke-width="0.8" opacity="0.5"/>
+        <line x1="205" y1="345" x2="205" y2="390" stroke="#6B4A2A" stroke-width="1.2" opacity="0.6"/>
+        <line x1="0" y1="100" x2="130" y2="290" stroke="#F2ECD9" stroke-width="30" opacity="0.08"/>
+      </svg>
+      <div class="artisan-badge">
+        <span class="artisan-badge-name">Cụ Giàng Thị Mai</span>
+        <span class="artisan-badge-detail">Bản Lùng Tám · Quản Bạ, Hà Giang · 72 tuổi</span>
+      </div>
+    </div>
+    <div class="artisan-content fade-up">
+      <div class="section-label">Nghệ nhân · Câu chuyện</div>
+      <h2 class="section-title">Biết trong tay —<br><em>không phải bằng đầu óc</em></h2>
+      <div class="divider"></div>
+      <blockquote class="artisan-quote">"Lụa này ngoan. Biết nhường."</blockquote>
+      <p>Cụ không nhớ mình dệt chiếc váy đầu tiên năm bao nhiêu tuổi. "Còn bé thôi. Mẹ bảo ngồi xem. Rồi tự làm được lúc nào không hay."</p>
+      <p>Năm nay cụ bảy mươi hai tuổi. Đôi mắt hơi mờ. Nhưng nhìn vào sợi chỉ thì không mờ. Tay cụ chạy qua khung dệt, thỉnh thoảng dừng lại, rờ vào chỗ sợi lụa Bảo Lộc chúng tôi mang lên — lần đầu tiên cụ thử kết hợp hai loại sợi này. Gật đầu.</p>
+      <p>Mỗi sản phẩm trong BST "Sớm Mai" gắn tên nghệ nhân cụ thể. Không phải nhãn hiệu mơ hồ "dệt thủ công bởi cộng đồng". Là tên người, bản làng, mùa dệt.</p>
+      <p>Lụa Lành không kể chuyện thương hại. Chúng tôi kể về sự kiên nhẫn — của người dệt và của người mặc.</p>
+    </div>
+  </div>
+</section>
+
+<div class="voice">
+  <div class="container">
+    <blockquote class="voice-quote">"Sợi gai giữ lưng thẳng, sợi lụa giữ lòng mềm."</blockquote>
+    <p class="voice-attr">Lụa Lành · BST Sớm Mai 2026</p>
+  </div>
+</div>
+
+<section class="visual">
+  <div class="container">
+    <div class="section-label">Thẩm mỹ hình ảnh</div>
+    <h2 class="section-title">Gợi ý<br><em>nhìn & cảm</em></h2>
+    <div class="divider"></div>
+    <div class="visual-grid fade-up">
+      <div class="visual-item"><div class="visual-item-num">01</div><div class="visual-icon"></div><h4>Chân dung sản phẩm tối giản</h4><p>Phông nền trung tính: xám nhạt, vôi trắng, nền đất. Ánh sáng tự nhiên dịu. Cận cảnh hạt nút sần, mép vải không gấp máy, nhãn ghi tên nghệ nhân.</p></div>
+      <div class="visual-item"><div class="visual-item-num">02</div><div class="visual-icon"></div><h4>Đối lập núi rừng – phố thị</h4><p>Bản Lùng Tám, sương mù, đá tai mèo — chuyển sang phố lớn Hà Nội / Sài Gòn. Cùng một bộ váy, lúc ở bản, lúc ở phố. Âm thanh khung cửi chồng lên hình ảnh thành thị.</p></div>
+      <div class="visual-item"><div class="visual-item-num">03</div><div class="visual-icon"></div><h4>Quy trình thủ công – không thương hại</h4><p>Đôi tay chai sần nối sợi gai đứt — cận tay, không cận mặt khóc lóc. Nồi tro bếp đang sôi. Không có hình ảnh cụ già khổ đau. Chỉ có sự kiên nhẫn, khéo léo, nghiêm cẩn.</p></div>
+      <div class="visual-item"><div class="visual-item-num">04</div><div class="visual-icon"></div><h4>Đặc tả "70/30" – cảm xúc chất liệu</h4><p>Macro bề mặt vải — từng hạt nút sần, ánh bóng mờ của sáp ong. So sánh trực quan: lụa tơ tằm 100% cạnh lụa gai 70/30. Người xem muốn chạm tay vào.</p></div>
+      <div class="visual-item"><div class="visual-item-num">05</div><div class="visual-icon"></div><h4>Ứng dụng đời sống – quiet luxury thực tế</h4><p>Ngồi làm việc tại bàn gỗ, laptop, tách trà. Đi bộ trên phố. Không posing căng thẳng, không cười giả tạo. Tay chạm lên vải. Phụ kiện: khuyên bạc thô, dép da.</p></div>
+      <div class="visual-item"><div class="visual-item-num">06</div><div class="visual-icon"></div><h4>Màu chàm – sự thay đổi theo ánh sáng</h4><p>Slow-motion chiếc váy chàm từ bóng râm ra nắng: màu chuyển từ xanh đậm gần đen sang xanh thẳm, rồi ánh tím nhẹ. Âm thanh: tiếng vải lụa gai xào nhẹ.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="blogs" id="blog">
+  <div class="container">
+    <div class="blogs-intro"><div><div class="section-label">Câu chuyện · Bài viết</div><h2 class="section-title">Từ sợi —<br><em>đến người mặc</em></h2></div></div>
+    <div class="blog-grid">
+      <div class="blog-card" onclick="openBlog(0)"><div class="blog-card-inner"><span class="blog-num">01</span><span class="blog-tag">Hành trình · Nguyên liệu</span><h3 class="blog-card-title">Đi tìm sợi gai giữa vách đá tai mèo</h3><p class="blog-excerpt">Hà Giang tháng Mười. Sương chưa tan lúc tám giờ sáng. Chúng tôi đi từ Quản Bạ lúc trời còn xanh lét, con đường nhỏ bám vào vách núi như sợi chỉ buộc vào mép vải.</p><span class="blog-read">Đọc bài</span></div></div>
+      <div class="blog-card" onclick="openBlog(1)"><div class="blog-card-inner"><span class="blog-num">02</span><span class="blog-tag">Nghệ nhân · Ký ức</span><h3 class="blog-card-title">Cụ Mai 72 tuổi và câu chuyện chiếc váy ngày Tết</h3><p class="blog-excerpt">Cụ không nhớ mình dệt chiếc váy đầu tiên năm bao nhiêu tuổi. "Còn bé thôi. Mẹ bảo ngồi xem. Rồi tự làm được lúc nào không hay."</p><span class="blog-read">Đọc bài</span></div></div>
+      <div class="blog-card" onclick="openBlog(2)"><div class="blog-card-inner"><span class="blog-num">03</span><span class="blog-tag">Màu sắc · Kỹ thuật</span><h3 class="blog-card-title">Luộc tro bếp và sáp ong: Bí mật của màu trắng ngà không tẩy trắng</h3><p class="blog-excerpt">Màu trắng khó nhất. Không phải vì khó tạo ra — mà vì khó tạo ra đúng cách. Trắng công nghiệp thì dễ: clo, hydrogen peroxide, vài giờ ngâm, ra trắng tinh.</p><span class="blog-read">Đọc bài</span></div></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5px;background:var(--ecru-dark);margin-top:1.5px">
+      <div class="blog-card" onclick="openBlog(3)"><div class="blog-card-inner"><span class="blog-num">04</span><span class="blog-tag">Chất liệu · Bí mật</span><h3 class="blog-card-title">70% lụa + 30% gai: Bản giao hưởng của sự trái ngược</h3><p class="blog-excerpt">Lần đầu tiên chúng tôi đề xuất kết hợp lụa tơ tằm với sợi gai dầu, người thợ dệt lắc đầu. Không phải vì không làm được. Vì tại sao lại làm vậy.</p><span class="blog-read">Đọc bài</span></div></div>
+      <div class="blog-card" onclick="openBlog(4)"><div class="blog-card-inner"><span class="blog-num">05</span><span class="blog-tag">Đời sống · Quiet Luxury</span><h3 class="blog-card-title">Mặc Lụa Lành vào phố: Khi quiet luxury không còn là khẩu hiệu</h3><p class="blog-excerpt">Quiet luxury bắt đầu xuất hiện ở Việt Nam như một từ khóa khoảng hai năm trước. Ban đầu, nó có nghĩa đúng: sang trọng kín đáo, không logo, không màu sắc la hét.</p><span class="blog-read">Đọc bài</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)"><div class="modal" id="modal"><div class="modal-header"><button class="modal-close" onclick="closeModalBtn()">✕</button><span class="modal-blog-num" id="modal-num"></span><h2 class="modal-title" id="modal-title"></h2></div><div class="modal-body" id="modal-body"></div></div></div>
+
+<footer>
+  <div class="container">
+    <div><div class="footer-brand">Lụa Lành</div><p class="footer-tagline">"Sợi gai giữ lưng thẳng –<br>Sợi lụa giữ lòng mềm."<br><br>BST Sớm Mai · 2026</p></div>
+    <div class="footer-col"><h5>Bộ sưu tập</h5><ul><li>Sớm Mai 2026</li><li>Màu Ecru · Trắng ngà</li><li>Màu Chàm · Indigo</li><li>Màu Nâu Trầm</li></ul></div>
+    <div class="footer-col"><h5>Câu chuyện</h5><ul><li>Nghệ nhân cụ Giàng Thị Mai</li><li>Bản Lùng Tám, Quản Bạ</li><li>Lụa tơ tằm Bảo Lộc</li><li>Sợi gai dầu hữu cơ</li></ul></div>
+  </div>
+  <div class="footer-bottom container">© 2026 Lụa Lành · Không hóa chất · Không thương hại · Chỉ có sự kiên nhẫn</div>
+</footer>
+
+<script>
+const blogs = [
+  { num: "Bài 01 · Hành trình & Nguyên liệu", title: "Đi tìm sợi gai giữa vách đá tai mèo", body: `<p>Hà Giang tháng Mười. Sương chưa tan lúc tám giờ sáng.</p><p>Chúng tôi đi từ Quản Bạ lúc trời còn xanh lét, con đường nhỏ bám vào vách núi như sợi chỉ buộc vào mép vải. Hai bên là đá. Không phải đá tròn, không phải đá hiền — là đá tai mèo, nhọn và sắc như răng cưa, mọc thẳng lên trời. Giữa những kẽ đá đó, cây gai dầu mọc.</p><p>Không phải trồng ở đất bằng. Không phải vườn được chăm bón. Chúng mọc ở những chỗ mà cái gì khác đều bỏ cuộc.</p><p><strong>Cây gai dầu không cần đất mềm.</strong></p><p>Nếu ai đó chưa từng nhìn thấy cây gai dầu ngoài tự nhiên, họ sẽ không nhận ra ngay. Không phải vì nó bé — mà vì nó trông không có gì đặc biệt. Thân cứng. Lá hơi nhám. Hoa nhỏ và không có mùi. Không phải thứ mà bạn dừng lại để chụp ảnh.</p><p>Nhưng khi người dân tộc H'Mông ở đây nhìn vào cây gai dầu, họ thấy thứ khác: thấy sợi.</p><p>Không phải ai cũng biết rằng để lấy được sợi từ cây gai dầu, người ta phải tước từng thanh vỏ ngoài, ngâm nước, phơi khô, rồi chẻ nhỏ — một công đoạn kéo dài hàng tuần trước khi sợi đủ mềm để xe. Không có máy móc. Không có công thức nào viết thành văn bản. Chỉ có tay, mắt, và thứ kiến thức truyền miệng từ bà sang mẹ, từ mẹ sang con gái.</p><p>Cụ Giàng Thị Mai gọi đó là "biết trong tay" — không phải biết bằng đầu óc.</p><h3>Tại sao Quản Bạ?</h3><p>Khi Lụa Lành quyết định dùng sợi gai cho BST "Sớm Mai", câu hỏi đầu tiên không phải dùng loại sợi nào — mà là sợi đến từ đâu.</p><p>Sợi gai trồng ở đất bằng, bón phân hóa học, thu hoạch bằng máy — sợi đó có. Rẻ hơn. Đều hơn. Nhưng nó không có cái gì mà chúng tôi đang tìm.</p><p>Sợi gai Quản Bạ khác ở chỗ: nó lớn lên trong điều kiện khắc nghiệt. Đất ít, nước ít, nhiệt độ đêm lạnh hơn ban ngày cả chục độ. Cây phải tự cứng lại để tồn tại. Và vì thế, sợi từ thân cây đó cứng hơn, dai hơn, giữ form tốt hơn — không phải vì con người làm gì với nó, mà vì điều kiện tự nhiên đã làm điều đó từ trước.</p><p>Khi chúng tôi đưa sợi gai Quản Bạ vào trong cấu trúc vải, cái thô ráp đó không biến mất — nó chuyển thành đứng dáng. Vai áo giữ hình. Thân váy không xẹp. Và trên bề mặt vải, những hạt nút sần nhỏ xuất hiện — dấu vết của sợi gai được dệt tay, không qua máy ép phẳng.</p><h3>Buổi chiều ở bản Lùng Tám</h3><p>Chúng tôi dừng lại ở bản lúc bốn giờ chiều, khi ánh sáng đổ vàng qua những tấm vải treo trước hiên. Một người phụ nữ đang ngồi xe sợi — không ngẩng đầu khi nghe tiếng bước chân, tay vẫn quay đều. Chúng tôi ngồi xuống đá cạnh bà, im lặng. Mười lăm phút sau, bà hỏi: "Từ đâu đến?"</p><p>Hà Nội.</p><p>Bà gật đầu, không hỏi thêm. Tiếp tục xe sợi.</p><p>Đó là lúc chúng tôi hiểu: người ở đây không cần ai từ thành phố đến giải thích giá trị của thứ họ đang làm. Họ đã biết. Họ chỉ cần người có thể kể lại — đúng, không thêm bớt.</p><p>Lụa Lành cố gắng làm việc đó.</p><p>Mỗi tấm vải trong BST "Sớm Mai" ghi rõ bản làng và nghệ nhân. Không phải để trang trí nhãn mác. Để sợi gai đi đúng đường về tay người biết trân trọng nó.</p>` },
+  { num: "Bài 02 · Nghệ nhân & Ký ức", title: "Cụ Mai 72 tuổi và câu chuyện chiếc váy ngày Tết", body: `<p>Cụ không nhớ mình dệt chiếc váy đầu tiên năm bao nhiêu tuổi.</p><p>"Còn bé thôi. Mẹ bảo ngồi xem. Rồi tự làm được lúc nào không hay."</p><p>Cụ Giàng Thị Mai ngồi trước hiên nhà, tay đặt trên khung dệt quen thuộc đến mức chúng tôi không thể phân biệt được đâu là gỗ đâu là tay cụ — tất cả đều chai, đều nâu, đều kiên nhẫn.</p><p>Năm nay cụ bảy mươi hai tuổi. Đôi mắt hơi mờ. Nhưng nhìn vào sợi chỉ thì không mờ.</p><h3>Chiếc váy ngày Tết — không bao giờ mặc hai lần giống nhau</h3><p>Trong văn hóa H'Mông, váy Tết không phải váy đẹp nhất. Váy Tết là váy mang theo nhiều nhất — màu sắc của năm cũ, hy vọng của năm mới, câu chuyện của người mặc.</p><p>Cụ Mai kể: ngày còn trẻ, mỗi dịp cận Tết, các cô gái trong bản ngồi lại cùng nhau. Không phải để chọn mẫu — không có mẫu. Mà để kể. Năm nay có gì vui, có gì buồn, muốn mang theo cái gì, muốn bỏ lại cái gì. Rồi từ những câu chuyện đó, màu sắc và hoa văn sẽ được dệt vào váy.</p><p>"Hai chiếc váy không bao giờ giống nhau. Vì hai năm không bao giờ giống nhau."</p><p>Cụ nói câu này xong, dừng lại. Như thể tự nghe lại xem mình vừa nói gì.</p><h3>Màu chàm của cụ — không phải màu xanh</h3><p>Nhiều người nhìn vải chàm và gọi đó là màu xanh. Cụ Mai lắc đầu.</p><p>"Xanh là xanh lá. Chàm là chàm."</p><p>Hai từ khác nhau. Hai thứ khác nhau hoàn toàn.</p><p>Màu chàm không có trong bảng màu Pantone. Không thể pha bằng thuốc nhuộm công nghiệp mà ra đúng. Nó được tạo ra bằng lá cây chàm tươi — ủ, lọc, ngâm vải rồi phơi, rồi lại ngâm. Mỗi lần ngâm thêm một lần phơi, màu đi sâu thêm một chút. Cụ Mai nói phải ngâm ít nhất mười lần mới đủ.</p><p>Mười lần. Mỗi lần để khô hoàn toàn.</p><p>Và điều kỳ lạ nhất: màu chàm không phai theo thời gian — nó đậm hơn. Tiếp xúc với không khí, với mồ hôi người, với ánh sáng — phản ứng oxy hóa làm màu trầm lại, sâu hơn. Chiếc váy cụ mặc mấy chục năm có màu chàm tối hơn chiếc vừa dệt xong.</p><p>Đó là thứ không thể làm giả được.</p><h3>Ngày Tết năm ngoái, cụ không dệt váy mới</h3><p>Không phải vì không có sức. Cụ bảo: "Năm ngoái không có chuyện gì để dệt."</p><p>Chúng tôi ngồi im một lúc, không biết đây là câu trả lời buồn hay bình thản. Có lẽ cả hai.</p><p>Nhưng năm nay, khi chúng tôi đến, cụ đang dệt. Sợi gai thô đan cùng sợi lụa Bảo Lộc mà chúng tôi mang lên — lần đầu tiên cụ thử kết hợp hai loại sợi này. Tay cụ chạy qua khung dệt, thỉnh thoảng dừng lại, rờ vào chỗ sợi lụa mềm hơn, gật đầu.</p><p>"Lụa này ngoan. Biết nhường."</p><p>Chúng tôi ghi lại câu đó.</p><p>Lụa Lành không dạy ai làm gì. Cụ Mai không cần học cách dệt từ chúng tôi. Điều chúng tôi có thể làm — và cố làm — là đưa tấm vải cụ dệt đến đúng người. Kể câu chuyện của cụ không rút gọn, không tô vẽ. Và đặt tên cụ lên tấm vải, rõ ràng, không giấu vào dòng chữ nhỏ góc nhãn mác.</p><p><em>Cụ Giàng Thị Mai · Bản Lùng Tám · Quản Bạ, Hà Giang</em></p>` },
+  { num: "Bài 03 · Màu sắc & Kỹ thuật", title: "Luộc tro bếp và sáp ong: Bí mật của màu trắng ngà không tẩy trắng", body: `<p>Màu trắng khó nhất.</p><p>Không phải vì khó tạo ra — mà vì khó tạo ra đúng cách. Trắng công nghiệp thì dễ: clo, hydrogen peroxide, vài giờ ngâm, ra trắng tinh. Nhưng đó là màu trắng của cái gì đó đã bị tẩy hết — như một tờ giấy đã bị xóa quá nhiều lần, mặt ngoài phẳng nhưng bên trong xơ mòn.</p><p>Màu trắng ngà của "Sớm Mai" khác hoàn toàn. Nó không trắng vì bị tẩy. Nó trắng vì được nuôi.</p><h3>Tro bếp — thứ mà người ta vứt đi</h3><p>Trong bếp của người H'Mông ở Hà Giang, củi đốt quanh năm. Tro không bỏ. Tro được gom lại, phơi khô, giữ trong hũ. Không phải vì tiết kiệm. Vì tro có việc của nó.</p><p>Tro bếp chứa kali carbonate — một loại kiềm tự nhiên. Khi hòa tan vào nước nóng và lọc lấy phần trong, ra một thứ gọi là nước tro — nhẹ, trong, không màu, nhưng có tính kiềm đủ để "mở" cấu trúc sợi vải ra mà không phá hủy nó.</p><p>Sợi tơ tằm Bảo Lộc khi mới kéo ra có màu vàng kem — màu của sericin, lớp protein bọc ngoài mỗi sợi tơ. Nếu muốn nhuộm màu khác hoặc giữ màu tự nhiên ổn định, sericin cần được loại bỏ. Quá trình đó gọi là degumming — và tro bếp làm việc này bằng cách kiềm hóa nhẹ, từ từ, không ăn mòn sợi.</p><p>Kết quả: sợi tơ sau khi luộc tro trắng ngà, mềm hơn, bóng hơn — và không bị yếu đi.</p><h3>Sáp ong — thứ mà con ong không định cho ai</h3><p>Sáp ong vào công đoạn sau. Sau khi sợi tơ đã được làm sạch bằng nước tro và phơi khô, một lớp sáp ong đun chảy sẽ được quét nhẹ lên bề mặt vải. Không phải để tạo màu — sáp ong gần như trong suốt khi mỏng. Mà để khóa màu.</p><p>Sáp ong tạo một lớp màng lipid mỏng trên bề mặt sợi. Lớp màng này làm hai việc: giữ cho sợi không hút ẩm quá mức — nên vải ít nhăn hơn khi mặc — và tạo ra ánh bóng tự nhiên. Không phải bóng gương như lụa công nghiệp xử lý hóa học. Mà là bóng mờ, kiểu như ánh sáng đi qua một lớp kính mờ.</p><p>Đó là lý do màu trắng ngà của Lụa Lành có chiều sâu. Nhìn dưới ánh sáng tự nhiên, nó không phẳng — nó lay động.</p><h3>Tại sao không dùng chlorine?</h3><p>Câu trả lời ngắn: vì chlorine phá sợi.</p><p>Sợi tơ tằm là protein — giống như tóc người. Khi bạn tẩy tóc, tóc trắng ra nhưng xơ, dễ gãy. Nguyên lý tương tự với tơ tằm: tẩy trắng bằng hóa chất cho màu trắng sáng hơn, nhưng sợi protein bị phá vỡ cấu trúc. Vải ra mềm, bóng, nhưng mong manh — sau vài chục lần giặt, mỏng dần.</p><p>Màu trắng ngà từ tro bếp và sáp ong không sáng bằng. Nó không cạnh tranh với trắng công nghiệp trên ảnh chụp. Nhưng nó bền. Màu không phai, không ố vàng theo kiểu hóa chất phân hủy — mà trầm xuống theo tuổi vải, theo cách mà vải cũ đẹp hơn vải mới.</p><h3>Một chi tiết nhỏ mà chúng tôi thích</h3><p>Khi giặt vải lần đầu, nước sẽ hơi ngả màu kem nhạt — đó là lớp sáp ong ngoài cùng trôi ra. Bình thường. Sau lần đó, vải ổn định. Màu giữ nguyên, ánh bóng mờ vẫn còn — nhưng lúc này là ánh của chính sợi tơ, không cần thêm lớp gì bên ngoài.</p><p>Đó là lúc tấm vải thực sự trở thành của người mặc nó.</p><p><em>Màu trắng ngà trong BST "Sớm Mai" được tạo bằng tro bếp và sáp ong thu từ các hộ nuôi ong tự nhiên ở Đồng Văn. Không hydrogen peroxide. Không optical brightener. Không clo.</em></p>` },
+  { num: "Bài 04 · Chất liệu & Bí mật", title: "70% lụa + 30% gai: Bản giao hưởng của sự trái ngược", body: `<p>Lần đầu tiên chúng tôi đề xuất kết hợp lụa tơ tằm với sợi gai dầu, người thợ dệt lắc đầu.</p><p>Không phải vì không làm được. Vì tại sao lại làm vậy.</p><p>Hai loại sợi này không có gì chung. Lụa mềm — gai cứng. Lụa bóng — gai thô. Lụa se đều — gai có nút sần tự nhiên. Đặt chúng cạnh nhau trên khung dệt như đặt hai người không hiểu ngôn ngữ của nhau vào cùng một căn phòng.</p><p>Nhưng chúng tôi đã thử. Và thứ ra từ khung dệt đó không giống lụa, không giống gai — nó là thứ thứ ba.</p><h3>Tại sao 70/30 — không phải 50/50, không phải 80/20?</h3><p>Câu hỏi này mất gần ba tháng thử nghiệm để trả lời.</p><p>60% gai thì vải quá cứng — mặc vào người như đang đeo thứ gì đó, không phải mặc thứ gì đó. 20% gai thì mất tác dụng — sợi gai bị lụa "nuốt" vào, không còn đứng dáng, không còn tạo được hạt nút trên bề mặt.</p><p>70/30 là điểm mà hai loại sợi bắt đầu lắng nghe nhau.</p><p>Lụa chiếm phần lớn, nên cầm tay vào vải, cảm giác đầu tiên vẫn là mềm. Nhưng khi mặc lên người, sợi gai đủ nhiều để giữ thân vải không bị xẹp. Vai không đổ. Eo không nhăn. Tà váy rủ xuống đúng hình — không cần may bóp.</p><p>Đó là điều mà đa số vải lụa không làm được một mình: mềm nhưng giữ hình.</p><h3>Hạt nút — lỗi hay đặc điểm?</h3><p>Khi cầm tấm vải của Lụa Lành, ngón tay sẽ chạm vào những điểm nhỏ hơi sần trên bề mặt. Không đều đặn. Không theo quy luật nào có thể đoán trước.</p><p>Đó là sợi gai.</p><p>Trong dệt công nghiệp, sợi được ép đều bằng máy trước khi đưa vào khung — không hạt, không nút, mặt vải phẳng hoàn toàn. Nhưng sợi gai dệt tay giữ lại những điểm dày mỏng tự nhiên của sợi thực vật. Khi dệt cài vào lụa, những điểm đó nổi lên thành hạt nhỏ — đều đặn theo mắt nhìn từ xa, nhưng gần lại thì mỗi hạt một hình dáng riêng.</p><p>Khách hàng đầu tiên nhận mẫu thử hỏi: "Đây có phải lỗi vải không?"</p><p>Không. Đây là dấu của tay người.</p><p>Vải máy không có hạt vì máy không có sai số. Vải tay có hạt vì tay người có nhịp — lúc nhanh, lúc chậm, lúc dừng lại nghĩ. Và mỗi sự dừng lại đó để lại một dấu nhỏ trên vải.</p><h3>Cảm giác mặc — không giải thích được bằng thông số</h3><p>Có những thứ không viết vào bảng mô tả sản phẩm được.</p><p>Như cái cách lụa gai đặt trên vai — nặng hơn lụa thường một chút, nhưng không nặng theo kiểu gánh. Nặng theo kiểu ổn định. Như khi bạn đặt bàn tay lên vai ai đó — không đè, chỉ đặt.</p><p>Hay cái âm thanh nhỏ khi vải chuyển động — không phải xột xoạt như tơ tằm nguyên chất, không im như cotton, mà có tiếng rất nhẹ, giống tiếng của cái gì đó đang suy nghĩ.</p><p>Hay cái cách vải thay đổi dưới ánh sáng khác nhau. Dưới đèn vàng, lụa lên màu, gai chìm vào nền. Dưới ánh mặt trời, gai nổi lên, hạt nút lấp lánh nhẹ. Cùng một tấm vải — hai khuôn mặt.</p><h3>Bản giao hưởng không cần nhạc trưởng</h3><p>Trong dàn nhạc, violin không làm viola trở nên thừa. Trumpet không cố át flute. Mỗi nhạc cụ giữ tiếng của mình, và khi tất cả chơi cùng lúc, thứ ra không phải là tiếng của nhạc cụ nào — mà là thứ chỉ có khi chúng ở cùng nhau.</p><p>Lụa giữ cho gai không thô. Gai giữ cho lụa không mỏng manh. Và người mặc — người mặc không cần phải chọn giữa mềm và mạnh.</p><p>Họ có cả hai.</p><p><em>BST "Sớm Mai" sử dụng tỉ lệ 70% lụa tơ tằm Bảo Lộc / 30% sợi gai hữu cơ Quản Bạ. Tỉ lệ này được thử nghiệm qua 11 mẫu vải trong ba tháng trước khi chốt. Không phải con số ngẫu nhiên.</em></p>` },
+  { num: "Bài 05 · Đời sống & Quiet Luxury", title: "Mặc Lụa Lành vào phố: Khi quiet luxury không còn là khẩu hiệu", body: `<p>Quiet luxury bắt đầu xuất hiện ở Việt Nam như một từ khóa khoảng hai năm trước.</p><p>Ban đầu, nó có nghĩa đúng: sang trọng kín đáo, không logo, không màu sắc la hét, không cần ai nhìn vào cũng biết giá tiền. Thứ sang trọng mà người mặc biết — không cần người xung quanh xác nhận.</p><p>Rồi dần dần, nó trở thành một aesthetic khác. Kem, be, nâu nude, vải trơn. Nhìn vào là biết ngay: đây là người đang mặc "quiet luxury". Cái kín đáo đó bỗng nhiên trở nên ồn ào theo cách riêng của nó.</p><p>Lụa Lành không dùng từ quiet luxury. Nhưng nếu phải dùng một từ để mô tả BST "Sớm Mai" — thì đó là từ gần nhất.</p><h3>Buổi sáng đi làm</h3><p>Váy lụa gai không cần ủi.</p><p>Không phải vì không nhăn — mà vì sợi gai có cấu trúc đứng dáng tự nhiên. Gấp lại qua đêm, sáng lấy ra lắc nhẹ, vài nếp nhăn nhỏ tự thả ra. Những nếp còn lại không phải nhăn — là nếp sống, kiểu mà người ta thường thấy ở áo linen Ý hay áo gai Nhật.</p><p>Sợ nhăn là sợ vải công nghiệp nhăn — loại nhăn ngẫu nhiên, xấu. Nếp của lụa gai có hướng, có lý do. Nó không làm bạn trông như vừa ngủ dậy. Nó làm bạn trông như người không cần cố.</p><h3>Buổi trưa họp online</h3><p>Màu chàm hoặc nâu củ của lụa gai không bị "nuốt" bởi camera laptop.</p><p>Đây là một vấn đề thực tế mà ít ai nói đến: màu từ thuốc nhuộm hóa học thường bị camera ghi lại sai sắc độ — đỏ thành cam, xanh thành tím, kem thành xám. Màu từ nhuộm tự nhiên có phổ màu khác — phong phú hơn, không phẳng — và camera đọc được sắc độ đó chính xác hơn.</p><p>Không phải lý do chọn vải để họp online. Nhưng là một chi tiết nhỏ mà người mặc thường nhận ra sau, khi xem lại ảnh chụp màn hình.</p><h3>Buổi chiều ra phố</h3><p>Có một thứ kỳ lạ xảy ra khi mặc vải nhuộm tự nhiên dưới ánh nắng.</p><p>Màu thay đổi. Không phải phai — màu dịch chuyển theo góc nhìn. Chàm dưới nắng thẳng trông xanh hơn. Dưới bóng cây trông tím hơn. Chiều tà thì gần với đen. Đó là đặc tính của phân tử màu tự nhiên — chúng tán xạ ánh sáng theo nhiều hướng, không hấp thụ một chiều như màu tổng hợp.</p><p>Kết quả là bạn mặc một màu nhưng người nhìn thấy nhiều hơn một màu — tùy góc, tùy giờ, tùy ánh sáng. Sang trọng không phải vì đắt. Mà vì có chiều sâu.</p><h3>Giặt như thế nào?</h3><p>Giặt tay với nước mát. Xà phòng trung tính hoặc nước vo gạo — nước vo gạo thực ra tốt hơn vì có tinh bột nhẹ giúp sợi tơ giữ form.</p><p>Không vắt mạnh. Cuộn trong khăn khô, ép nhẹ rồi phơi trong bóng râm. Sợi tơ co lại khi gặp nhiệt độ cao — không phơi nắng thẳng, không máy sấy.</p><p>Lần đầu giặt, nước có màu nhạt. Bình thường — đó là lớp sáp ong ngoài cùng. Từ lần hai trở đi, màu ổn định.</p><h3>Mặc bao lâu thì hỏng?</h3><p>Câu hỏi sai.</p><p>Câu đúng là: mặc bao lâu thì nó trở thành của mình thực sự.</p><p>Lụa gai cần thời gian để định hình theo người mặc — như giày da cần đi nhiều lần mới vừa chân. Sợi gai mềm dần. Màu chàm trầm xuống. Những hạt nút trên bề mặt nhẵn lại theo chỗ thường chạm tay. Sau sáu tháng, một năm — tấm vải bắt đầu mang dấu của bạn, không thể nhầm với ai.</p><p>Đó là thứ mà vải công nghiệp không bao giờ làm được. Vải công nghiệp cũ theo nghĩa xấu đi — nhạt màu, bai sợi, mỏng dần. Lụa gai cũ theo nghĩa khác: nó thuần hóa, trở thành thứ gì đó riêng của người mặc.</p><h3>Quiet luxury không phải khẩu hiệu khi nó là sự thật</h3><p>Không có logo trên tấm vải Lụa Lành. Không có tên thương hiệu thêu ở cổ. Chỉ có một mảnh vải nhỏ ghi tên người dệt và bản làng — thứ mà đa số người không để ý đến cho đến khi ai đó hỏi chiếc áo này mua ở đâu.</p><p>Lúc đó, bạn sẽ không trả lời bằng tên thương hiệu.</p><p>Bạn sẽ kể về cụ Mai. Về màu chàm mười lần ngâm. Về sợi gai mọc giữa đá tai mèo.</p><p>Và người hỏi sẽ im lặng một chút, gật đầu — theo kiểu người ta gật đầu khi nghe một thứ gì đó có thật.</p>` }
+];
+
+function openBlog(i) { const b = blogs[i]; document.getElementById('modal-num').textContent = b.num; document.getElementById('modal-title').textContent = b.title; document.getElementById('modal-body').innerHTML = b.body; document.getElementById('modal-overlay').classList.add('open'); document.body.style.overflow = 'hidden'; }
+function closeModalBtn() { document.getElementById('modal-overlay').classList.remove('open'); document.body.style.overflow = ''; }
+function closeModal(e) { if (e.target === document.getElementById('modal-overlay')) closeModalBtn(); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModalBtn(); });
+const observer = new IntersectionObserver((entries) => { entries.forEach((entry, i) => { if (entry.isIntersecting) { setTimeout(() => entry.target.classList.add('visible'), i * 80); } }); }, { threshold: 0.1 });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
